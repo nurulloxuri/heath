@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Здоровья - Твой путь к здоровой жизни</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="mascot">🥕</span>
+                <h1>HealthUZ</h1>
+            </div>
+            <nav class="nav">
+                <!-- Removed black/white toggle button -->
+                
+                <button class="nav-btn" onclick="showSection('home')">🏠 Главная</button>
+                <button class="nav-btn" onclick="showSection('nutrition')">🍎 Питание</button>
+                <button class="nav-btn" onclick="showSection('sports')">🏃 Спорт</button>
+                <button class="nav-btn" onclick="showSection('water')">💧 Вода</button>
+                <!-- Added About Us navigation button -->
+                <button class="nav-btn" onclick="showSection('about')">ℹ️ О нас</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <!-- Added health and fitness hero images -->
+                <div class="hero-images">
+                    <img src="Mindfulness-With-Family-Mindfulness-Course-Singapore.jpg" alt="Family Meditation" class="hero-img hero-img-1">
+                    <img src="meal.jpeg" alt="Healthy Foods" class="hero-img hero-img-2">
+                    <img src="kids.png" alt="Kids Exercise" class="hero-img hero-img-3">
+                </div>
+                
+                <!-- Enhanced floating elements with more animations -->
+                <div class="floating-elements">
+                    <div class="cloud cloud1">☁️</div>
+                    <div class="cloud cloud2">☁️</div>
+                    <div class="cloud cloud3">☁️</div>
+                    <div class="sun">☀️</div>
+                    <div class="fruit fruit1">🍎</div>
+                    <div class="fruit fruit2">🍌</div>
+                    <div class="fruit fruit3">🍊</div>
+                    <div class="fruit fruit4">🥕</div>
+                    <div class="fruit fruit5">🥬</div>
+                    <div class="sparkle sparkle1">✨</div>
+                    <div class="sparkle sparkle2">⭐</div>
+                    <div class="sparkle sparkle3">💫</div>
+                </div>
+                <div class="hero-content">
+                    <h2 class="animated-text">Добро пожаловать в мир здоровья!</h2>
+                    <p class="subtitle">Здоровый день начинается с тебя!</p>
+                    <!-- Enhanced start button with gradient and pulse animation -->
+                    <button class="start-btn pulse-glow" onclick="showSection('nutrition')">
+                        <span class="btn-icon"></span>
+                        Начать путешествие
+                        <span class="btn-sparkle"></span>
+                    </button>
+                </div>
+                <div class="progress-section">
+                    <h3></h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="healthProgress"></div>
+                        <!-- Added animated progress indicator -->
+                        <div class="progress-indicator" id="progressIndicator">🏃</div>
+                    </div>
+                    <div class="avatar-container">
+                        <div class="avatar-wrapper">
+                            <div class="avatar" id="healthAvatar">😊</div>
+                            <div class="avatar-glow"></div>
+                        </div>
+                        <p>Очки здоровья: <span id="healthPoints" class="points-counter">0</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nutrition Section -->
+        <section id="nutrition" class="section">
+            <div class="container">
+                <h2>🍎 Правильное питание</h2>
+                
+                <!-- Added healthy cooking images section -->
+                <div class="nutrition-hero">
+                    <img src="cooking.jpg" alt="Healthy Cooking" class="nutrition-main-img">
+                    <div class="nutrition-benefits">
+                        <img src="fruit.png" alt="Fresh Fruits" class="benefit-img">
+                        <img src="vegatable.jpg" alt="Fresh Vegetables" class="benefit-img">
+                        <img src="bowl.webp" alt="Healthy Bowl" class="benefit-img">
+                    </div>
+                </div>
+                
+                <!-- Added cooking tips section with images -->
+                <div class="cooking-tips">
+                    <h3>🍳 Советы по здоровому приготовлению</h3>
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <div class="tip-image">🥗</div>
+                            <h4>Больше овощей</h4>
+                            <p>Добавляйте красочные овощи в каждый прием пищи</p>
+                        </div>
+                        <div class="tip-card">
+                            <div class="tip-image">🍳</div>
+                            <h4>Готовьте на пару</h4>
+                            <p>Сохраняйте витамины, готовя на пару или запекая</p>
+                        </div>
+                        <div class="tip-card">
+                            <div class="tip-image">🧂</div>
+                            <h4>Меньше соли</h4>
+                            <p>Используйте травы и специи вместо соли</p>
+                        </div>
+                        <div class="tip-card">
+                            <div class="tip-image">🥑</div>
+                            <h4>Полезные жиры</h4>
+                            <p>Авокадо, орехи и оливковое масло - ваши друзья</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="nutrition-game">
+                    <h3>Собери полезную тарелку!</h3>
+                    <!-- Enhanced game with recipe suggestions -->
+                    <div class="recipe-suggestions">
+                        <h4>💡 Попробуй эти рецепты:</h4>
+                        <div class="recipe-cards">
+                            <div class="recipe-card" onclick="showRecipe('smoothie')">
+                                <img src="smothih.jpg" alt="Green Smoothie">
+                                <span>Зеленый смузи</span>
+                            </div>
+                            <div class="recipe-card" onclick="showRecipe('salad')">
+                                <img src="salad.jpg" alt="Rainbow Salad">
+                                <span>Радужный салат</span>
+                            </div>
+                            <div class="recipe-card" onclick="showRecipe('fruit')">
+                                <img src="Rainbow-Fruit-Skewers-10.webp" alt="Fruit Kabobs">
+                                <span>Фруктовые шашлычки</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Enhanced plate with animated border -->
+                    <div class="plate-container">
+                        <div class="plate" id="plate">
+                            <div class="plate-inner">🍽️</div>
+                            <div class="plate-glow"></div>
+                        </div>
+                        <div class="plate-score" id="plateScore">0/5</div>
+                    </div>
+                    <!-- Enhanced food items with better animations -->
+                    <div class="food-items">
+                        <div class="food-item healthy" data-type="healthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🍎</span>
+                            <span class="food-name">Яблоко</span>
+                        </div>
+                        <div class="food-item healthy" data-type="healthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🥕</span>
+                            <span class="food-name">Морковь</span>
+                        </div>
+                        <div class="food-item healthy" data-type="healthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🥬</span>
+                            <span class="food-name">Салат</span>
+                        </div>
+                        <div class="food-item healthy" data-type="healthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🍌</span>
+                            <span class="food-name">Банан</span>
+                        </div>
+                        <div class="food-item healthy" data-type="healthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🥦</span>
+                            <span class="food-name">Брокколи</span>
+                        </div>
+                        <div class="food-item unhealthy" data-type="unhealthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🍔</span>
+                            <span class="food-name">Бургер</span>
+                        </div>
+                        <div class="food-item unhealthy" data-type="unhealthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🍟</span>
+                            <span class="food-name">Картошка фри</span>
+                        </div>
+                        <div class="food-item unhealthy" data-type="unhealthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🍰</span>
+                            <span class="food-name">Торт</span>
+                        </div>
+                        <div class="food-item unhealthy" data-type="unhealthy" onclick="selectFood(this)">
+                            <span class="food-emoji">🍭</span>
+                            <span class="food-name">Конфета</span>
+                        </div>
+                    </div>
+                    <div class="score">
+                        <div class="score-item good">
+                            <span class="score-icon">✅</span>
+                            <span>Полезная еда: <span id="healthyScore">0</span></span>
+                        </div>
+                        <div class="score-item bad">
+                            <span class="score-icon">❌</span>
+                            <span>Вредная еда: <span id="unhealthyScore">0</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sports Section -->
+        <section id="sports" class="section">
+            <div class="container">
+                <h2>🏃 Физическая активность</h2>
+                
+                <!-- Added fitness and meditation images -->
+                <div class="sports-gallery">
+                    <img src="kids.webp" alt="Kids Yoga" class="sports-img">
+                    <img src="family.avif" alt="Family Running" class="sports-img">
+                    <img src="Types-of-Meditation.jpg" alt="Meditation" class="sports-img">
+                    <img src="games.jpg" alt="Active Games" class="sports-img">
+                </div>
+                
+                <!-- Added meditation section -->
+                <div class="meditation-section">
+                    <h3>🧘 Медитация и релаксация</h3>
+                    <div class="meditation-area">
+                        <img src="scene.jpg" alt="Meditation Scene" class="meditation-bg">
+                        <div class="meditation-controls">
+                            <button class="meditation-btn" onclick="startMeditation('breathing')">
+                                <span class="btn-icon">🫁</span>
+                                Дыхательная медитация
+                            </button>
+                            <iframe width="1128" height="634" src="https://www.youtube.com/embed/4S3yJkGWM4E" title="10 Minutes Of Peaceful Forest Sounds For Meditation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <button class="meditation-btn" onclick="startMeditation('nature')">
+                                <span class="btn-icon">🌿</span>
+                                Звуки природы
+                            </button>
+                            <button class="meditation-btn" onclick="startMeditation('body')">
+                                <span class="btn-icon">🧘‍♀️</span>
+                                Расслабление тела
+                            </button>
+                        </div>
+                        <div class="meditation-timer" id="meditationTimer">
+                            <div class="timer-display">00:00</div>
+                            <div class="breathing-guide" id="breathingGuide">Вдох...</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="exercise-area">
+                    <!-- Enhanced exercise character with background -->
+                    <div class="exercise-stage">
+                        <div class="exercise-background">
+                            <div class="bg-element bg1">🌳</div>
+                            <div class="bg-element bg2">🌸</div>
+                            <div class="bg-element bg3">🦋</div>
+                        </div>
+                        <div class="exercise-character" id="exerciseCharacter">🧍</div>
+                        <div class="exercise-effects" id="exerciseEffects"></div>
+                    </div>
+                    <!-- Enhanced exercise buttons with icons -->
+                    <div class="exercise-controls">
+                        <button class="exercise-btn squat-btn" onclick="doExercise('squat')">
+                            <span class="btn-icon">🤸</span>
+                            Приседания
+                        </button>
+                        <button class="exercise-btn jump-btn" onclick="doExercise('jump')">
+                            <span class="btn-icon">🤾</span>
+                            Прыжки
+                        </button>
+                        <button class="exercise-btn run-btn" onclick="doExercise('run')">
+                            <span class="btn-icon">🏃</span>
+                            Бег на месте
+                        </button>
+                        <button class="exercise-btn yoga-btn" onclick="doExercise('yoga')">
+                            <span class="btn-icon">🧘</span>
+                            Йога
+                        </button>
+                    </div>
+                    <div class="exercise-counter">
+                        <div class="counter-item">
+                            <span class="counter-icon">💪</span>
+                            <span>Упражнений: <span id="exerciseCount" class="counter-value">0</span></span>
+                        </div>
+                        <div class="counter-item">
+                            <span class="counter-icon">👣</span>
+                            <span>Шагов сегодня: <span id="stepCount" class="counter-value">0</span></span>
+                        </div>
+                        <button class="step-btn" onclick="addSteps()">
+                            <span class="btn-icon">➕</span>
+                            Добавить 100 шагов
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Water Section -->
+        <section id="water" class="section">
+            <div class="container">
+                <h2>💧 Питьевой режим</h2>
+                
+                <!-- Added hydration benefits images -->
+                <div class="hydration-benefits">
+                    <img src="bottle.jpg" alt="Infused Water" class="water-img">
+                    <img src="waters.jpeg" alt="Hydration" class="water-img">
+                </div>
+                
+                <div class="water-tracker">
+                    <div class="water-bottle" id="waterBottle">
+                        <div class="water-level" id="waterLevel"></div>
+                        <div class="bottle-body">🍼</div>
+                    </div>
+                    <div class="water-controls">
+                        <button class="water-btn" onclick="drinkWater()">Выпить стакан воды</button>
+                        <p>Выпито стаканов: <span id="waterCount">0</span> / 8</p>
+                    </div>
+                    <div class="water-game">
+                        <h3>Поймай капли!</h3>
+                        <!-- Enhanced water game with power-ups -->
+                        <div class="drop-game" id="dropGame">
+                            <div class="game-stats">
+                                <span>Капли: <span id="dropsCount">0</span></span>
+                                <span>Уровень: <span id="gameLevel">1</span></span>
+                                <span>Время: <span id="gameTime">30</span>с</span>
+                            </div>
+                            <button onclick="startDropGame()" class="game-start-btn">Начать игру</button>
+                            <div class="power-ups" id="powerUps">
+                                <div class="power-up" data-type="speed">⚡ Скорость</div>
+                                <div class="power-up" data-type="multi">✨ Мульти-капли</div>
+                                <div class="power-up" data-type="time">⏰ Время</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+                    
+                    <!-- Added memory game -->
+                    <div class="memory-game">
+                        <h3>🧠 Память о здоровье</h3>
+                        <div class="memory-grid" id="memoryGrid">
+                            <!-- Memory cards will be generated by JavaScript -->
+                        </div>
+                        <button onclick="startMemoryGame()" class="game-btn">Новая игра</button>
+                        <div class="memory-stats">
+                            <span>Пары найдено: <span id="pairsFound">0</span>/8</span>
+                            <span>Ходы: <span id="moves">0</span></span>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-section">
+                        <h3>Викторина о здоровье</h3>
+                        <div class="quiz" id="quiz">
+                            <p id="quizQuestion">Правда ли, что морковь улучшает зрение?</p>
+                            <button onclick="answerQuiz(true)">Правда</button>
+                            <button onclick="answerQuiz(false)">Ложь</button>
+                            
+                        </div>
+                        <p id="quizResult"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us section remains the same -->
+        <section id="about" class="section about">
+  <div class="container">
+    <!-- Hero -->
+    <header class="about-hero">
+      <h2>ℹ️ О нас — HealthUz</h2>
+      <p class="subtitle">
+        Мы создаем будущее здорового образа жизни для детей и взрослых
+      </p>
+    </header>
+
+    <!-- Mission -->
+    <div class="about-mission">
+      <article class="mission-card">
+        <div class="icon">🎯</div>
+        <h3>Наша миссия</h3>
+        <p>
+          Сделать здоровый образ жизни увлекательным и доступным для каждого. Мы
+          верим, что здоровье — это не скучные правила, а веселое приключение!
+        </p>
+      </article>
+
+      <article class="mission-card">
+        <div class="icon">🌟</div>
+        <h3>Наши ценности</h3>
+        <p>
+          Мы ценим игровой подход к обучению, научную обоснованность наших
+          советов и индивидуальный подход к каждому пользователю.
+        </p>
+      </article>
+
+      <article class="mission-card">
+        <div class="icon">🚀</div>
+        <h3>Наше видение</h3>
+        <p>
+          Мир, где каждый ребенок и взрослый знает, как заботиться о своем
+          здоровье, и делает это с удовольствием каждый день.
+        </p>
+      </article>
+    </div>
+
+    <!-- Features -->
+    <div class="about-features">
+      <h3>Что мы предлагаем</h3>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="icon">🎮</div>
+          <h4>Интерактивные игры</h4>
+          <p>Обучение через игру — самый эффективный способ запомнить полезные привычки</p>
+        </div>
+        <div class="feature-item">
+          <div class="icon">📊</div>
+          <h4>Отслеживание прогресса</h4>
+          <p>Видите свои достижения и мотивируйтесь продолжать здоровый образ жизни</p>
+        </div>
+        <div class="feature-item">
+          <div class="icon">🏆</div>
+          <h4>Система наград</h4>
+          <p>Получайте очки здоровья и достижения за каждое полезное действие</p>
+        </div>
+        <div class="feature-item">
+          <div class="icon">🧠</div>
+          <h4>Образовательный контент</h4>
+          <p>Научно обоснованная информация о питании, спорте и здоровом образе жизни</p>
+        </div>
+        <div class="feature-item">
+          <div class="icon">👨‍👩‍👧‍👦</div>
+          <h4>Для всей семьи</h4>
+          <p>Контент адаптирован как для детей, так и для взрослых</p>
+        </div>
+        <div class="feature-item">
+          <div class="icon">📱</div>
+          <h4>Удобный интерфейс</h4>
+          <p>Простой и интуитивно понятный дизайн для пользователей любого возраста</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="about-stats">
+      <h3>Наши достижения</h3>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="number">5,000+</div>
+          <p>Счастливых пользователей</p>
+        </div>
+        <div class="stat-item">
+          <div class="number">100+</div>
+          <p>Выполненных упражнений</p>
+        </div>
+        <div class="stat-item">
+          <div class="number">8+</div>
+          <p>Стаканов воды выпито</p>
+        </div>
+        <div class="stat-item">
+          <div class="number">95%</div>
+          <p>Довольных родителей</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="about-contact">
+      <h3>Свяжитесь с нами</h3>
+      <div class="contact-grid">
+        <a href="mailto:info@mirzdorovya.ru" class="contact-item">📧 ibrohimvalijonov@gmail.com</a>
+        <a href="tel:+78001234567" class="contact-item">📱 +998 (90) 015-39-50</a>
+        <a href="https://www.mirzdorovya.ru" target="_blank" class="contact-item">🌐 www.mirzdorovya.ru</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2025 HealthUZ — Будь здоров каждый день! 🌟</p>
+    <span class="footer-note">Сделано с ❤️ для здорового будущего</span>
+  </div>
+</footer>
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
